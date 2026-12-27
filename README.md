@@ -2,9 +2,9 @@
 
 A tiny, fast game launcher for Windows. It shows a folder of game shortcuts instantly, with each game's Steam artwork behind it.
 
-**Made by Phenomenal**
+**Made by Phenomenal. Free and open source.**
 
-**Built in Rust** | **0.4-0.8% CPU** | **16 MB of RAM** | **One 1.3 MB file, nothing to install**
+**Open source** | **Built in Rust** | **0.4-0.8% CPU** | **16 MB of RAM** | **One 1.3 MB file, nothing to install**
 
 [**Download the latest version**](../../releases/latest)
 
@@ -101,7 +101,7 @@ The artwork is added automatically. For games that aren't on Steam, right-click 
 - **What it sends:** only the ID numbers of your games, to Steam's own servers, to find and download artwork. No account details, no tracking, no ads.
 - **What it changes:** only the Steam settings that choose which account signs in. It keeps a backup next to each Steam file it changes (`*.vdf.gameshelf-backup`). Those backups stay on your PC; don't share them.
 - **No administrator rights needed.**
-- **See for yourself:** all the source code is here. Account switching is in `src/steam.rs`, and everything that goes online is in `src/art.rs`.
+- **Open source, so you can see for yourself:** all the code is on this page. Account switching is in `src/steam.rs`, and everything that goes online is in `src/art.rs`.
 
 Only download GameShelf from this page. Copies from other places may have been changed.
 
@@ -110,6 +110,16 @@ Only download GameShelf from this page. Copies from other places may have been c
 1. Install Rust from [rustup.rs](https://rustup.rs), including the Visual Studio C++ build tools it offers.
 2. In this folder, run `cargo build --release`.
 3. The program is at `target\release\GameShelf.exe`.
+
+## How it was made
+
+GameShelf was made by Phenomenal with the help of two AI assistants, Claude and Gemini. All of the code, the security checks and the way the app works were tested and approved by Phenomenal before release.
+
+Found a problem? Please report it on the [Issues](../../issues) page.
+
+## Licence
+
+GameShelf is open source under the [MIT licence](LICENSE). You can use it, change it and share it for free, as long as you keep the copyright notice.
 
 ---
 
