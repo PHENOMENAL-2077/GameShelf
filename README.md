@@ -4,13 +4,48 @@ A tiny, fast game launcher for Windows. It shows a folder of game shortcuts inst
 
 **Made by Phenomenal**
 
+**Built in Rust** | **0.4-0.8% CPU** | **16 MB of RAM** | **One 1.3 MB file, nothing to install**
+
+[**Download the latest version**](../../releases/latest)
+
 ## Features
 
 - Opens a folder of game shortcuts straight away, from its own icon cache
 - Steam banner, logo and play time for the game you point at, with a smooth cross-fade
+- The whole window takes on the colours of that game
 - Switches to the Steam account a game belongs to, with Steam starting hidden in the tray
-- Fonts, icon size, colours, blur, tint and more, all in one settings panel (F2)
-- Light on the CPU and memory: one small program, nothing to install
+- New games get their artwork automatically
+- Search by simply typing a name
+- Never sees your Steam passwords ([details](#your-steam-accounts-are-safe))
+
+## Make it yours
+
+Press **F2** to open the settings. Every change shows immediately.
+
+| What | What you can change |
+|---|---|
+| **Text** | Any font on your PC, size, bold, italic, and up to 6 lines per name (or no names at all) |
+| **Icons** | Size, spacing, round corners, order by name or newest |
+| **Colours** | Ready-made themes, or your own background, text and highlight colours; window opacity |
+| **Game banner** | Shown on hover, on click, or off; adjustable height |
+| **Glass behind the games** | The whole artwork blurred, or the banner mirrored; blur, colour, brightness, tint strength, tint colour and darkness. Each of the two keeps its own settings |
+| **Wallpaper glass** | With the banner off: your desktop wallpaper as frosted glass, with its own blur and tint |
+| **Window** | Show or hide the scroll bar, search bar, number of games and loading time; full screen with F11 |
+| **Starting games** | One click or double click; afterwards stay open, minimise or close; automatic Steam account switching on or off |
+
+Right-click a game to change its icon or background, choose its Steam account, or delete its shortcut.
+
+## Light on your PC
+
+GameShelf is written in **Rust** and draws everything itself. There is no browser or game engine inside, which is what makes many launchers heavy.
+
+| | Measured |
+|---|---|
+| **CPU** | 0.4-0.8% while browsing games, about 0% when idle |
+| **Memory** | 16 MB |
+| **Test PC** | Intel Xeon E3-1246 v3 (2014) with DDR3 memory, Windows 10, 137 games |
+
+Figures are from Task Manager on the author's PC and will differ a little on yours. While new artwork downloads, a small second GameShelf process runs and closes by itself when it is done.
 
 ## Set it up on a new PC
 
@@ -57,10 +92,18 @@ The artwork is added automatically. For games that aren't on Steam, right-click 
 - **Steam asks for a password:** sign in to that account once with *Remember me* ticked.
 - **Start fresh:** close GameShelf and delete `%LOCALAPPDATA%\GameShelf`. Your games and shortcuts are not touched.
 
-## What it touches
+## Your Steam accounts are safe
 
-- It contacts Steam's servers only to find and download artwork, and sends them only the ID numbers of your games.
-- To switch accounts it closes Steam, changes which remembered account signs in, and starts Steam again. It keeps a backup next to each Steam file it changes (`*.vdf.gameshelf-backup`).
+**GameShelf has no access to your Steam passwords.** It never asks for them, reads them, stores them or sends them anywhere.
+
+- **Steam does the signing in, not GameShelf.** To switch accounts, GameShelf closes Steam, tells it which of your remembered accounts to use, and starts it again. If Steam ever needs a password or a Steam Guard code, you enter it in Steam's own window.
+- **What it reads on your PC:** the names and ID numbers of the accounts Steam remembers, which games are installed, and your play time.
+- **What it sends:** only the ID numbers of your games, to Steam's own servers, to find and download artwork. No account details, no tracking, no ads.
+- **What it changes:** only the Steam settings that choose which account signs in. It keeps a backup next to each Steam file it changes (`*.vdf.gameshelf-backup`). Those backups stay on your PC; don't share them.
+- **No administrator rights needed.**
+- **See for yourself:** all the source code is here. Account switching is in `src/steam.rs`, and everything that goes online is in `src/art.rs`.
+
+Only download GameShelf from this page. Copies from other places may have been changed.
 
 ## Build it yourself
 
