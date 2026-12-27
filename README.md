@@ -10,29 +10,22 @@ Has an **Automatic Steam Account Switcher** which will automatically change Stea
 [**Download the latest version**](../../releases/latest)
 
 ## Screenshots
-<img width="1917" height="1079" alt="60" src="https://github.com/user-attachments/assets/354e133b-edb8-499b-89e2-3a266cc3e1a8" />
-<img width="1913" height="1080" alt="59" src="https://github.com/user-attachments/assets/d01f8c6a-c033-46aa-b4e9-104c51f3ca87" />
 
-**RESOURCE USAGE**
-<img width="1143" height="934" alt="61" src="https://github.com/user-attachments/assets/8e468ce2-02bb-48a3-9dd1-ec0bfe715a03" />
+<img alt="GameShelf showing Dave the Diver" src="https://github.com/user-attachments/assets/354e133b-edb8-499b-89e2-3a266cc3e1a8" />
 
-**FROSTED GLASS** (if you don't want to use Steam banners)
-<img width="1907" height="1060" alt="image" src="https://github.com/user-attachments/assets/8b945f31-0438-476b-9de2-43b3413d78f2" />
+<img alt="GameShelf showing Nine Sols" src="https://github.com/user-attachments/assets/d01f8c6a-c033-46aa-b4e9-104c51f3ca87" />
 
+### Frosted glass (if you don't want to use Steam banners)
 
+<img alt="GameShelf with the desktop wallpaper as frosted glass" src="https://github.com/user-attachments/assets/8b945f31-0438-476b-9de2-43b3413d78f2" />
 
-**SETTINGS PANEL**
+### Settings panel
 
+<img width="380" align="top" alt="Settings, upper half" src="https://github.com/user-attachments/assets/e6132c6e-8bdb-42a5-a525-9d8aecf3515c" /> <img width="380" align="top" alt="Settings, lower half" src="https://github.com/user-attachments/assets/fbbb6f6d-a2ac-42eb-aeb6-6f0b51ab2c3a" />
 
+### Resource usage
 
-
-
-
-<img width="386" height="601" alt="67" src="https://github.com/user-attachments/assets/fbbb6f6d-a2ac-42eb-aeb6-6f0b51ab2c3a" />
-<img width="382" height="1039" alt="66" src="https://github.com/user-attachments/assets/e6132c6e-8bdb-42a5-a525-9d8aecf3515c" />
-
-
-
+<img width="800" alt="Task Manager: GameShelf at 0.2% CPU and 16.7 MB" src="https://github.com/user-attachments/assets/8e468ce2-02bb-48a3-9dd1-ec0bfe715a03" />
 
 ## Features
 
