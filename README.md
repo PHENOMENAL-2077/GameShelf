@@ -1,7 +1,8 @@
 # GameShelf
 
 A tiny, fast game launcher for Windows. It shows a folder of game shortcuts instantly, with each game's Steam artwork behind it.
-Has an **Automatic Steam Account Switcher** which will automatically change Steam accounts based on the account which has the game
+
+Its **automatic Steam account switcher** signs in to the right account for the game you start.
 
 **Made by Phenomenal. Free and open source.**
 
@@ -54,6 +55,7 @@ Press **F2** to open the settings. Every change shows immediately.
 | **Starting games** | One click or double click; afterwards stay open, minimise or close; automatic Steam account switching on or off |
 
 Right-click a game to change its icon or background, choose its Steam account, or delete its shortcut.
+
 **To use frosted glass:** press F2, set *Show game on* to **Off**, then turn on **Wallpaper glass**. *Wallpaper blur* and *Wallpaper tint* adjust how it looks.
 
 ## Light on your PC
