@@ -8,7 +8,7 @@ A tiny, fast game launcher for Windows. It shows a folder of game shortcuts inst
 
 [**Download the latest version**](../../releases/latest)
 
-##Screenshots
+## Screenshots
 <img width="1917" height="1079" alt="60" src="https://github.com/user-attachments/assets/354e133b-edb8-499b-89e2-3a266cc3e1a8" />
 <img width="1913" height="1080" alt="59" src="https://github.com/user-attachments/assets/d01f8c6a-c033-46aa-b4e9-104c51f3ca87" />
 
