@@ -5,7 +5,7 @@ Has an **Automatic Steam Account Switcher** which will automatically change Stea
 
 **Made by Phenomenal. Free and open source.**
 
-**Open source** | **Built in Rust** | **0.4-0.8% CPU** | **16 MB of RAM** | **One 1.3 MB file, nothing to install**
+**Open source** | **Built in Rust** | **0.4-0.8% CPU** | **17 MB of RAM** | **One 1.3 MB file, nothing to install**
 
 [**Download the latest version**](../../releases/latest)
 
@@ -63,7 +63,7 @@ GameShelf is written in **Rust** and draws everything itself. There is no browse
 | | Measured |
 |---|---|
 | **CPU** | 0.4-0.8% while browsing games, about 0% when idle |
-| **Memory** | 16 MB |
+| **Memory** | 17 MB |
 | **Test PC** | Intel Xeon E3-1246 v3 (2014) with DDR3 memory, Windows 10, 137 games |
 
 Figures are from Task Manager on the author's PC and will differ a little on yours. While new artwork downloads, a small second GameShelf process runs and closes by itself when it is done.
