@@ -8,11 +8,37 @@ A tiny, fast game launcher for Windows. It shows a folder of game shortcuts inst
 
 [**Download the latest version**](../../releases/latest)
 
+##Screenshots
+<img width="1917" height="1079" alt="60" src="https://github.com/user-attachments/assets/354e133b-edb8-499b-89e2-3a266cc3e1a8" />
+<img width="1913" height="1080" alt="59" src="https://github.com/user-attachments/assets/d01f8c6a-c033-46aa-b4e9-104c51f3ca87" />
+
+**RESOURCE USAGE**
+<img width="1143" height="934" alt="61" src="https://github.com/user-attachments/assets/8e468ce2-02bb-48a3-9dd1-ec0bfe715a03" />
+
+**FROSTED GLASS** (if you don't want to use Steam banners)
+<img width="1907" height="1060" alt="image" src="https://github.com/user-attachments/assets/8b945f31-0438-476b-9de2-43b3413d78f2" />
+
+
+
+**SETTINGS PANEL**
+
+
+
+
+
+
+<img width="386" height="601" alt="67" src="https://github.com/user-attachments/assets/fbbb6f6d-a2ac-42eb-aeb6-6f0b51ab2c3a" />
+<img width="382" height="1039" alt="66" src="https://github.com/user-attachments/assets/e6132c6e-8bdb-42a5-a525-9d8aecf3515c" />
+
+
+
+
 ## Features
 
 - Opens a folder of game shortcuts straight away, from its own icon cache
 - Steam banner, logo and play time for the game you point at, with a smooth cross-fade
 - The whole window takes on the colours of that game
+- Don't want banners? Turn them off and use **frosted glass** instead, which shows your desktop wallpaper softly blurred behind your games
 - Switches to the Steam account a game belongs to, with Steam starting hidden in the tray
 - New games get their artwork automatically
 - Search by simply typing a name
@@ -34,6 +60,7 @@ Press **F2** to open the settings. Every change shows immediately.
 | **Starting games** | One click or double click; afterwards stay open, minimise or close; automatic Steam account switching on or off |
 
 Right-click a game to change its icon or background, choose its Steam account, or delete its shortcut.
+**To use frosted glass:** press F2, set *Show game on* to **Off**, then turn on **Wallpaper glass**. *Wallpaper blur* and *Wallpaper tint* adjust how it looks.
 
 ## Light on your PC
 
