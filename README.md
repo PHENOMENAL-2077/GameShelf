@@ -1,6 +1,7 @@
 # GameShelf
 
 A tiny, fast game launcher for Windows. It shows a folder of game shortcuts instantly, with each game's Steam artwork behind it.
+Has an **Automatic Steam Account Switcher** which will automatically change Steam accounts based on the account which has the game
 
 **Made by Phenomenal. Free and open source.**
 
